@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What We Sell | Kofi's Corner Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="index.html" class="logo">Kofi's Corner Shop</a>
+      <button id="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+      <nav id="links" class="links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="items.html" class="active">What We Sell</a>
+        <a href="index.html#order">Call / Order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-title">
+      <h1>What We Sell</h1>
+      <p>Prices may change slightly depending on market supply.</p>
+      <div class="filters">
+        <button type="button" class="filter active" data-cat="all">All</button>
+        <button type="button" class="filter" data-cat="food">Food</button>
+        <button type="button" class="filter" data-cat="drinks">Drinks</button>
+        <button type="button" class="filter" data-cat="home">Household</button>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Shop items">
+      <article class="item" data-cat="food">
+        <img src="images/rice.jpg" alt="Bag of white rice">
+        <h2>Rice (5 kg)</h2>
+        <p class="price">GHS 95</p>
+      </article>
+
+      <article class="item" data-cat="food">
+        <img src="images/oil.jpg" alt="Bottle of cooking oil">
+        <h2>Cooking Oil (1 L)</h2>
+        <p class="price">GHS 32</p>
+      </article>
+
+      <article class="item" data-cat="food">
+        <img src="images/eggs.jpg" alt="Crate of fresh eggs">
+        <h2>Eggs (Half crate)</h2>
+        <p class="price">GHS 40</p>
+      </article>
+
+      <article class="item" data-cat="drinks">
+        <img src="images/water.jpg" alt="Pack of bottled drinking water">
+        <h2>Bottled Water (Pack)</h2>
+        <p class="price">GHS 25</p>
+      </article>
+
+      <article class="item" data-cat="home">
+        <img src="images/soap.jpg" alt="Bars of washing soap">
+        <h2>Washing Soap (Bar)</h2>
+        <p class="price">GHS 12</p>
+      </article>
+
+      <article class="item" data-cat="drinks">
+        <img src="images/juice.jpg" alt="Carton of fruit juice">
+        <h2>Fruit Juice (1 L)</h2>
+        <p class="price">GHS 28</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Kofi's Corner Shop &middot; Community 4 Main Road</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
